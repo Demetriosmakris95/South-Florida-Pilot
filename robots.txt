@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://southfloridapilot.com/sitemap.xml
+Sitemap: https://southfloridapilot.com/news-sitemap.xml
